@@ -1,0 +1,72 @@
+[
+  {
+    "file": "arrow-right.svg",
+    "url": "https://raw.githubusercontent.com/tabler/tabler-icons/main/icons/outline/arrow-right.svg",
+    "sha256": "7e602a26d53e78ceb788f38cb89ec1d1091130c56d7829ca294b7ed0642277c6"
+  },
+  {
+    "file": "arrow-left.svg",
+    "url": "https://raw.githubusercontent.com/tabler/tabler-icons/main/icons/outline/arrow-left.svg",
+    "sha256": "12af90f1bb49b7ae62792ecf38d2fa8b39daa4753e39ebc3520d07482a90704f"
+  },
+  {
+    "file": "arrow-up.svg",
+    "url": "https://raw.githubusercontent.com/tabler/tabler-icons/main/icons/outline/arrow-up.svg",
+    "sha256": "c0a58436629c59996826b7980b0cbdfff51bfa289eefb2cceee494a964c5105e"
+  },
+  {
+    "file": "file-download.svg",
+    "url": "https://raw.githubusercontent.com/tabler/tabler-icons/main/icons/outline/file-download.svg",
+    "sha256": "8ac9b8aab1264f8863020fe1431543333c2f409aa0837059bb048778d35e69e4"
+  },
+  {
+    "file": "rotate-clockwise.svg",
+    "url": "https://raw.githubusercontent.com/tabler/tabler-icons/main/icons/outline/rotate-clockwise.svg",
+    "sha256": "df4126db6c4a8ef7fc713b2497e21d3b8c70bac9a9fb45db1f58e5dd486f467d"
+  },
+  {
+    "file": "rotate-2.svg",
+    "url": "https://raw.githubusercontent.com/tabler/tabler-icons/main/icons/outline/rotate-2.svg",
+    "sha256": "0af7fb9366cfdf5f226b51b7759323c8919ca7c5da244fe1cdf4c3a2a0c86c05"
+  },
+  {
+    "file": "menu-2.svg",
+    "url": "https://raw.githubusercontent.com/tabler/tabler-icons/main/icons/outline/menu-2.svg",
+    "sha256": "bcef199c5e53082a56c7bf33d4c48181b71373eb5d923cce8884aca09d106842"
+  },
+  {
+    "file": "x.svg",
+    "url": "https://raw.githubusercontent.com/tabler/tabler-icons/main/icons/outline/x.svg",
+    "sha256": "9350785360414c39450c3505f17d1745e55a7534edace8548e30cf49e3727d43"
+  },
+  {
+    "file": "calculator.svg",
+    "url": "https://raw.githubusercontent.com/tabler/tabler-icons/main/icons/outline/calculator.svg",
+    "sha256": "44ec05c7a5e8ad6b9cb6d0e5f58049746c51d163a0eface1cbb7d780976800ed"
+  },
+  {
+    "file": "chart-bar.svg",
+    "url": "https://raw.githubusercontent.com/tabler/tabler-icons/main/icons/outline/chart-bar.svg",
+    "sha256": "ca1d3717da5007a46a2cf7521f9df558fd6e159874696dd400626809ead41162"
+  },
+  {
+    "file": "chevron-down.svg",
+    "url": "https://raw.githubusercontent.com/tabler/tabler-icons/main/icons/outline/chevron-down.svg",
+    "sha256": "5a2e5c2a155ce06264a3f7299073ed636142dfd0b324b747387d9cfbf9fb5e3e"
+  },
+  {
+    "file": "building-store.svg",
+    "url": "https://raw.githubusercontent.com/tabler/tabler-icons/main/icons/outline/building-store.svg",
+    "sha256": "ecd2b1d0e458f6c5ef2db21571c8bc1d3650af4e1f505b7c43e218c9fa299be2"
+  },
+  {
+    "file": "arrows-shuffle.svg",
+    "url": "https://raw.githubusercontent.com/tabler/tabler-icons/main/icons/outline/arrows-shuffle.svg",
+    "sha256": "d17d782777733bb584c28d5b29c91c643f6749c5c7261be450e45a5e8c2d72af"
+  },
+  {
+    "file": "shopping-bag.svg",
+    "url": "https://raw.githubusercontent.com/tabler/tabler-icons/main/icons/outline/shopping-bag.svg",
+    "sha256": "6fa8439d3f0fbe988cbf906da5b6cf865f8d1bd683eeed9894d68c57bec14aeb"
+  }
+]

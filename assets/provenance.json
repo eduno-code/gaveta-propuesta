@@ -1,0 +1,56 @@
+[
+  {
+    "file": "logo-horizontal-aprobado.svg",
+    "source": "Gaveta-recuperado\\identidad-bosque\\assets\\logo-horizontal-aprobado.svg",
+    "sha256_original": "5cd72df9cdbd073d3cb23f20b2682573719979d9164651843617d7551663c703",
+    "transformation": "Copia exacta"
+  },
+  {
+    "file": "isotipo-relleno-aprobado.svg",
+    "source": "Gaveta-recuperado\\identidad-bosque\\assets\\isotipo-relleno-aprobado.svg",
+    "sha256_original": "dd8f56553ff4d9472b29b173d5005755558b874cd01c84146f980ee84a57b181",
+    "transformation": "Copia exacta"
+  },
+  {
+    "file": "bricolage-600.ttf",
+    "source": "Gaveta-recuperado\\identidad-bosque\\assets\\bricolage-600.ttf",
+    "sha256_original": "284891c74c258cff7233962e048d9470bfb9fc326b53dd0bca408789297c3409",
+    "transformation": "Copia exacta"
+  },
+  {
+    "file": "hanken-400.ttf",
+    "source": "Gaveta-recuperado\\identidad-bosque\\assets\\hanken-400.ttf",
+    "sha256_original": "451376abefae9121f5dd0372d26865e7654b1041b9fdacdf57c6bd5cbf691da0",
+    "transformation": "Copia exacta"
+  },
+  {
+    "file": "hanken-600.ttf",
+    "source": "Gaveta-recuperado\\identidad-bosque\\assets\\hanken-600.ttf",
+    "sha256_original": "b7a672834374ef3a96e81abd2fd9bb61b282d3e75711fd4d9097e7e2e8c3b823",
+    "transformation": "Copia exacta"
+  },
+  {
+    "file": "OFL-bricolagegrotesque.txt",
+    "source": "Gaveta-recuperado\\identidad-bosque\\assets\\OFL-bricolagegrotesque.txt",
+    "sha256_original": "4b5a7d8f37f5602621c8a8d7358a6a2e71317e6c231c661e15aef0275d3e07ba",
+    "transformation": "Copia exacta"
+  },
+  {
+    "file": "OFL-hankengrotesk.txt",
+    "source": "Gaveta-recuperado\\identidad-bosque\\assets\\OFL-hankengrotesk.txt",
+    "sha256_original": "e02ccb89a86839b22feff7872ff5cc355cc0f58318d29eee20e2cf83a612f16d",
+    "transformation": "Copia exacta"
+  },
+  {
+    "file": "logo-horizontal-crema-aprobado.svg",
+    "source": "GAVETA-logo-web-crema-transparente.svg",
+    "sha256_original": "0f143ce26b5a8c9bf9cd00d8642759a8e49e0d58db9169a37157523e291576ff",
+    "transformation": "Exact copy"
+  },
+  {
+    "file": "og-propuesta.png",
+    "source": "Browser screenshot of revision/portada-social.html, original user-provided Gaveta logo and local approved fonts",
+    "transformation": "1200x630 screenshot, no generated product imagery",
+    "sha256": "b49cbbfb9a18272588983834fef52734f9b7406873cf99e2b203fa04235ab0ef"
+  }
+]

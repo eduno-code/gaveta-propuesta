@@ -1,0 +1,12 @@
+revision/
+.impeccable/review/
+__pycache__/
+*.log
+*.zip
+publicar/
+.DS_Store
+.impeccable/
+PRODUCT.md
+DESIGN.md
+tests/browser-review.js
+tests/refresh-review.js
