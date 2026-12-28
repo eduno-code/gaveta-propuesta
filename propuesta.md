@@ -12,9 +12,9 @@ Acción de portada: Conoce la propuesta.
 
 Aprovechar lo que ya he construido con Gaveta para crecer más allá de los relojes.
 
-Los relojes son el punto de partida. La idea es construir un e-commerce de gadgets y productos de distintas categorías, importando directamente desde China para vender al mayor y al detal en Venezuela.
+Lo que te propongo es empezar con los relojes y poco a poco ir sumando gadgets y otros productos a Gaveta. Los traeríamos directamente de China para venderlos por internet, al mayor y al detal, aquí en Venezuela.
 
-Ya contamos con proveedores, redes sociales, clientes y experiencia con una primera importación. La idea es aumentar el volumen de mercancía para conseguir mejores precios y mayores márgenes de ganancia.
+Yo ya tengo proveedores, redes sociales y clientes, además de lo que aprendí con la primera importación. Con más capital podríamos traer más mercancía, negociar mejores precios y tener un mejor margen en las ventas.
 
 Ya hay una base. Ahora podemos hacerla crecer.
 
